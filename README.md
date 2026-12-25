@@ -12,34 +12,41 @@ The whole game is one file, `index.html`. There is nothing to install or build.
 
 To look around first, choose **Try the sample year**.
 
+This is version 1.0.2. See [what changed](CHANGELOG.md), or read the [design guide](DESIGN.md) before you change how it looks.
+
 ## What you do
 
 **Departures: leaving the old year**
 
-1. **Flight diary:** mark how far last year's resolutions got, then compare planes. This appears from your second year.
-2. **Packing:** upload your calendar and write your own highlights. One upload can hold 1,000 entries.
-3. **Check-in desk:** score points for guessing when things happened.
-4. **Security:** open each memory and swap stories.
-5. **Customs:** declare six good things about the year, in secret.
-6. **Departure lounge:** sit down and turn over your answers together.
+1. **Flight diary:** mark how far last year's resolutions got, then compare planes. Each resolution's weight counts for as far as it flew, so 10 kg that got halfway lands 5 kg. This appears from your second year.
+2. **Collection point:** read the letters you left yourselves last year. This also appears from your second year.
+3. **Packing:** upload your calendar and write your own highlights. One upload can hold 1,000 entries.
+4. **Check-in desk:** score points for guessing when things happened.
+5. **Security:** take turns to pick your top five memories, two each and the last one together. Talk about each one before the next.
+6. **Customs:** declare six good things about the year, in secret.
+7. **Departure lounge:** sit down and turn over your answers together.
 
 **Arrivals: landing in the new year**
 
-7. **Baggage claim:** list your resolutions and share out your own 23 kg. Heavier means it matters more.
-8. **Lockers:** leave a letter to yourself. It stays shut until 25 December next year, when you can both read each other's. It also shows up here when you play the next year.
-9. **Arrivals hall:** see your whole trip on one page.
+8. **Baggage claim:** list your resolutions and share out your own 23 kg. Heavier means it matters more. From your second year, you can carry over the ones you didn't finish.
+9. **Lockers:** leave a letter to yourself. It stays shut until 1 November next year, so you can play any time near the end of the year. Then you can both read each other's. It turns up at the collection point when you play the next year.
+10. **Arrivals hall:** see your whole trip on one page. Opening it once everything else is done ends the trip.
+
+The Collection point, Security, Departure lounge and Arrivals hall are for both of you, on one screen. The rest you each fill in on your own. Use **Playing as** on the page to switch between you.
 
 Each activity moves on once you've done it or pressed **Skip**. Skipped ones look different on the board and in the summary, and you can still do them later.
 
 ## Keep your records from year to year
 
-1. When you finish a year, go to **Setup** and choose **Export my data**. You get `the-layover-data.json`, which holds every year so far.
+1. When you finish a year, go to **Setup** and choose **Export**. The file is named after the players, such as `the-layover-ann-and-bo.json`, and it holds every year so far.
 2. Store that file somewhere private.
-3. Next year, open the game, go to **Setup**, choose **Import a file** and pick that file.
+3. Next year, open the game, go to **Setup**, choose **Import** and pick that file.
 4. Choose **Start another year** and play.
 5. Export again. The new file replaces the old one, because it contains all your years.
 
 An export and an import always match: the game checks each file before it downloads, and checks your saved years after an import. Finds you haven't sorted yet aren't included, and the game warns you about them first.
+
+Finished answers save by themselves. Half-written ones are kept in your browser as you type, and **Save** at the top saves everything at once. Half-written answers aren't in the export.
 
 The game is text only for now. Photos would make every export large and slow, and text comes back exactly as it left.
 
@@ -79,4 +86,3 @@ Nothing here is built or promised. It's a place to park good thoughts.
 - Pick favourites before the quiz, so a big calendar doesn't fill it with routine events.
 - Add a "Pass the screen" button when one person finishes an activity.
 - Check before sending the Flight diary if some planes haven't moved.
-- Rename "Send to lost luggage" to something warmer, such as "Leave it in 2026".
